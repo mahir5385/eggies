@@ -145,8 +145,8 @@ export default async function Home() {
             <span className="eyebrow">Our farm</span>
             <h2>Eggs you can trust</h2>
             <p>
-              Tell customers your story here: where your hens live, how you care for them and why you started. Edit
-              this text in app/page.tsx.
+              our eggs are directly harvested from on of the biggest farm in Bangladesh located in Rangpur. Maintaining Omega-3 fat and enough supply nutrients
+              which are essential and helpful for overall growwth.
             </p>
             <ul className="checks">
               <li><Icon name="check" /><span>Collected and packed by our own team</span></li>
